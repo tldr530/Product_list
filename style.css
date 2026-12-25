@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: inter;
+}
+
+/* --------------------------------------- */
+
+.body {
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 40px;
+  background-color: rgb(33, 33, 33);
+  border-radius: 20px;
+}
+
+.title {
+  color: white;
+}
+
+.counter {
+  font-size: 16px;
+  color: gray;
+  display: flex;
+  gap: 6px;
+}
+
+.line {
+  width: 100%;
+  border: 1px solid rgb(51, 51, 51);
+}
+
+.total {
+  font-size: 24px;
+  font-weight: 600;
+  color: rgb(98, 197, 98);
+  display: flex;
+  gap: 8px;
+}
+
+.cardsContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.card {
+  width: 100%;
+  background-color: rgb(18, 18, 18);
+  border-radius: 20px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.product {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+
+.amount {
+  font-size: 16px;
+  font-weight: 600;
+  color: orange;
+}
